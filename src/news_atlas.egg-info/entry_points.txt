@@ -1,2 +1,0 @@
-[console_scripts]
-news-atlas = news_atlas.cli:main
