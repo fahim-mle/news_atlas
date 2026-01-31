@@ -1,0 +1,25 @@
+[project]
+name = "news-atlas"
+version = "0.1.0"
+description = "Personal news collector + Obsidian knowledge base"
+requires-python = ">=3.11"
+dependencies = [
+  "feedparser>=6.0.11",
+  "httpx>=0.27.0",
+  "pydantic>=2.6.0",
+  "python-dateutil>=2.9.0",
+  "beautifulsoup4>=4.12.0",
+  "readability-lxml>=0.8.1",
+]
+
+[project.scripts]
+news-atlas = "news_atlas.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

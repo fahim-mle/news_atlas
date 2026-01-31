@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/news_atlas/__init__.py
+src/news_atlas/cli.py
+src/news_atlas.egg-info/PKG-INFO
+src/news_atlas.egg-info/SOURCES.txt
+src/news_atlas.egg-info/dependency_links.txt
+src/news_atlas.egg-info/entry_points.txt
+src/news_atlas.egg-info/requires.txt
+src/news_atlas.egg-info/top_level.txt
